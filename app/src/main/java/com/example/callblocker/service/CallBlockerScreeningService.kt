@@ -9,6 +9,7 @@ import com.example.callblocker.database.AppDatabase
 import com.example.callblocker.database.CallEntity
 import com.example.callblocker.helper.ContactHelper
 import com.example.callblocker.util.BlockMode
+import com.example.callblocker.util.PhoneNumberUtil
 import com.example.callblocker.util.PreferencesManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -27,7 +28,7 @@ class CallBlockerScreeningService : CallScreeningService() {
         Log.d("CallBlocker", "Receiving call from: $phoneNumber, Current Mode: $mode")
         
         val db = AppDatabase.getDatabase(applicationContext)
-        val isBlacklisted = db.blacklistDao().isBlacklisted(phoneNumber)
+        val isBlacklisted = PhoneNumberUtil.matchesAny(db.blacklistDao().getAllNumbers(), phoneNumber)
         
         var shouldBlock = isBlacklisted
         
