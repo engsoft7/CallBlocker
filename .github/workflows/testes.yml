@@ -15,7 +15,9 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - name: Configurar Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Apontar o SDK do Android (runner)
+        run: echo "sdk.dir=$ANDROID_SDK_ROOT" > local.properties
       - name: Rodar testes unitários
-        run: ./gradlew :app:testDebugUnitTest --stacktrace
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:testDebugUnitTest --stacktrace
