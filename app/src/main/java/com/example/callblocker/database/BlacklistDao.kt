@@ -20,4 +20,7 @@ interface BlacklistDao {
     
     @Query("SELECT EXISTS(SELECT 1 FROM blacklist WHERE phoneNumber = :number)")
     fun isBlacklisted(number: String): Boolean
+
+    @Query("SELECT phoneNumber FROM blacklist")
+    fun getAllNumbers(): List<String>
 }
