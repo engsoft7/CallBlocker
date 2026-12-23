@@ -2,12 +2,12 @@
 
 [![Baixar APK](https://img.shields.io/badge/Baixar-APK%20Premium-brightgreen?style=for-the-badge&logo=android)](https://github.com/engsoft7/CallBlocker/releases/latest)
 
-CallBlocker não é apenas um bloqueador de chamadas poderoso; ele é um **Discador Android Premium** completo, focado em minimalismo, performance e usabilidade. Com um design limpo e fluido inspirado na estética da Apple (iOS), ele substitui o aplicativo de telefone nativo do seu celular para oferecer uma experiência superior.
+CallBlocker não é apenas um bloqueador de chamadas poderoso; ele é um **Discador Android Premium** completo, focado em minimalismo, performance e usabilidade. Com um design limpo, fluido e próprio, ele substitui o aplicativo de telefone nativo do seu celular para oferecer uma experiência superior.
 
 ## ✨ Principais Funcionalidades
 
 ### 📱 Discador Premium (Novo!)
-- **Interface Apple-Style:** Tela de discagem elegante com feedback tátil (haptics) de luxo em cada tecla.
+- **Interface Limpa:** Tela de discagem elegante com feedback tátil (haptics) de luxo em cada tecla.
 - **Formatação Inteligente:** Formatação automática de números no padrão brasileiro enquanto você digita.
 - **Alerta Anti-Spam:** Detecta e avisa instantaneamente se o número digitado for um prefixo de telemarketing (ex: 0303) antes mesmo de ligar.
 - **Atalhos Rápidos:** Pressione e segure a tecla de apagar para limpar tudo, ou segure a tecla `1` para ligar direto para sua Caixa Postal.
